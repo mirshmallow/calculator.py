@@ -52,13 +52,13 @@ Are you sure you want to exit? (Y/N): y
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/mirshmallow/Python-Simple-Calculator.git
+git clone https://github.com/mirshmallow/Calculator.git
 ```
 
 2. Open the project folder:
 
 ```bash
-cd Python-Simple-Calculator
+cd Calculator
 ```
 
 3. Run the program:
@@ -71,7 +71,7 @@ python calculator.py
 ## Project Structure
 
 ```
-python-simple-calculator/
+Calculator/
 │
 ├── calculator.py
 └── README.md
